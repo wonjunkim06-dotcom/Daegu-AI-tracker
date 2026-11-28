@@ -14,13 +14,34 @@
     "plannedSupply": 2023,
     "status": "진행 중",
     "completedComplex": null,
-    "note": null,
-    "stageDates": {},
-    "notices": [],
+    "note": "국토부 통합데이터(2026.5)에는 착공으로 표시되나 2026.4.22 준공인가 고시 확인",
+    "stageDates": {
+      "정비구역지정": "2008-05-13",
+      "사업시행인가": "2015-12-11",
+      "준공": "2026-04-22"
+    },
+    "notices": [
+      {
+        "date": "2026-04-22",
+        "title": "대구광역시 남구 고시 제2026-29호 대명3동 뉴타운 재개발 준공인가",
+        "url": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=639561"
+      },
+      {
+        "date": "2015-12-11",
+        "title": "대구광역시 남구 고시 제2015-69호 대명3동 뉴타운 사업시행인가",
+        "url": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=352323"
+      },
+      {
+        "date": "2008-05-13",
+        "title": "대구광역시 고시 제2008-76호 대명3동 뉴타운 주택재개발 정비구역 지정",
+        "url": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=262345"
+      }
+    ],
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-02",
@@ -38,12 +59,31 @@
     "status": "진행 중",
     "completedComplex": null,
     "note": null,
-    "stageDates": {},
-    "notices": [],
+    "stageDates": {
+      "정비구역지정": "2008-09-22"
+    },
+    "notices": [
+      {
+        "date": "2025-12-04",
+        "title": "대구광역시 남구 고시 제2025-137호 명덕지구 재개발 부분 준공인가",
+        "url": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=639517"
+      },
+      {
+        "date": "2025-11-10",
+        "title": "대구광역시 고시 제2025-206호 명덕지구 재개발 정비구역 변경지정",
+        "url": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=621876"
+      },
+      {
+        "date": "2008-09-22",
+        "title": "대구광역시 고시 제2008-147호 대명2동 명덕지구 주택재개발 정비구역 지정",
+        "url": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=266577"
+      }
+    ],
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-03",
@@ -66,7 +106,8 @@
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-04",
@@ -84,12 +125,21 @@
     "status": "진행 중",
     "completedComplex": null,
     "note": null,
-    "stageDates": {},
-    "notices": [],
+    "stageDates": {
+      "정비구역지정": "2022-02-21"
+    },
+    "notices": [
+      {
+        "date": "2022-02-21",
+        "title": "대구광역시 고시 제2022-43호 봉덕1동구역(남구10) 재개발 정비구역 지정",
+        "url": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=561179"
+      }
+    ],
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-05",
@@ -112,7 +162,8 @@
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-06",
@@ -135,7 +186,8 @@
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-07",
@@ -153,12 +205,26 @@
     "status": "진행 중",
     "completedComplex": null,
     "note": null,
-    "stageDates": {},
-    "notices": [],
+    "stageDates": {
+      "정비구역지정": "2018-11-20"
+    },
+    "notices": [
+      {
+        "date": "2023-11-10",
+        "title": "대구광역시 고시 제2023-234호 봉덕1동우리 재개발 정비구역 변경",
+        "url": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=587343"
+      },
+      {
+        "date": "2018-11-20",
+        "title": "대구광역시 고시 제2018-237호 봉덕1동 우리 재개발 정비구역 지정",
+        "url": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=36348"
+      }
+    ],
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-08",
@@ -176,12 +242,36 @@
     "status": "진행 중",
     "completedComplex": null,
     "note": null,
-    "stageDates": {},
-    "notices": [],
+    "stageDates": {
+      "정비구역지정": "2009-03-10"
+    },
+    "notices": [
+      {
+        "date": "2026-09-21",
+        "title": "대구광역시 고시 제2026-169호 서봉덕 재개발 정비구역 변경지정",
+        "url": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=641579"
+      },
+      {
+        "date": "2025-08-19",
+        "title": "대구광역시 남구 고시 제2025-86호 서봉덕 재개발 사업시행계획 변경인가",
+        "url": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=624585"
+      },
+      {
+        "date": "2020-03-02",
+        "title": "대구광역시 고시 제2020-42호 서봉덕 재개발 정비구역 변경 지정",
+        "url": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=561181"
+      },
+      {
+        "date": "2009-03-10",
+        "title": "대구광역시 고시 제2009-42호 서봉덕 주택재개발 정비구역 지정",
+        "url": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=273725"
+      }
+    ],
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-09",
@@ -204,7 +294,8 @@
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-10",
@@ -223,11 +314,20 @@
     "completedComplex": null,
     "note": null,
     "stageDates": {},
-    "notices": [],
+    "notices": [
+      {
+        "date": "2021-06-30",
+        "title": "대구광역시 고시 제2021-178호 봉덕 대덕지구 재개발 정비구역 해제기한 연장",
+        "url": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=561194"
+      }
+    ],
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": [
+      "2021-06-30"
+    ]
   },
   {
     "id": "namgu-11",
@@ -250,7 +350,8 @@
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-12",
@@ -273,7 +374,8 @@
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-13",
@@ -296,7 +398,8 @@
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-14",
@@ -319,7 +422,8 @@
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-15",
@@ -342,7 +446,8 @@
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-16",
@@ -360,12 +465,32 @@
     "status": "진행 중",
     "completedComplex": null,
     "note": null,
-    "stageDates": {},
-    "notices": [],
+    "stageDates": {
+      "정비구역지정": "2019-05-20",
+      "사업시행인가": "2023-08-30"
+    },
+    "notices": [
+      {
+        "date": "2023-08-30",
+        "title": "대구광역시 남구 고시 제2023-61호 앞산점보 재개발 사업시행계획인가",
+        "url": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=587369"
+      },
+      {
+        "date": "2023-07-20",
+        "title": "대구광역시 고시 제2023-142호 앞산점보 재개발 정비구역 변경 지정",
+        "url": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=587318"
+      },
+      {
+        "date": "2019-05-20",
+        "title": "대구광역시 고시 제2019-109호 앞산점보 재개발 정비구역 지정",
+        "url": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=45463"
+      }
+    ],
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-17",
@@ -383,12 +508,28 @@
     "status": "진행 중",
     "completedComplex": null,
     "note": null,
-    "stageDates": {},
-    "notices": [],
+    "stageDates": {
+      "정비구역지정": "2022-03-30"
+    },
+    "notices": [
+      {
+        "date": "2026-02-20",
+        "title": "대구광역시 고시 제2026-27호 대명4동 재개발 정비구역 해제기한 연장",
+        "url": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=639568"
+      },
+      {
+        "date": "2022-03-30",
+        "title": "대구광역시 고시 제2022-78호 대명4동(남구36) 재개발 정비구역 지정",
+        "url": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=561254"
+      }
+    ],
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": [
+      "2026-02-20"
+    ]
   },
   {
     "id": "namgu-18",
@@ -411,7 +552,8 @@
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-19",
@@ -434,7 +576,8 @@
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-20",
@@ -457,7 +600,8 @@
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-21",
@@ -480,7 +624,8 @@
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-22",
@@ -503,7 +648,8 @@
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-23",
@@ -521,12 +667,21 @@
     "status": "진행 중",
     "completedComplex": null,
     "note": null,
-    "stageDates": {},
-    "notices": [],
+    "stageDates": {
+      "정비구역지정": "2023-11-10"
+    },
+    "notices": [
+      {
+        "date": "2023-11-10",
+        "title": "대구광역시 고시 제2023-233호 앞산보성 재건축 정비구역 지정",
+        "url": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=584677"
+      }
+    ],
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-24",
@@ -549,7 +704,8 @@
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-25",
@@ -567,12 +723,33 @@
     "status": "진행 중",
     "completedComplex": null,
     "note": null,
-    "stageDates": {},
-    "notices": [],
+    "stageDates": {
+      "정비구역지정": "2022-01-20"
+    },
+    "notices": [
+      {
+        "date": "2025-12-10",
+        "title": "대구광역시 고시 제2025-227호 앵두 재건축 정비구역 해제기한 연장",
+        "url": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=639502"
+      },
+      {
+        "date": "2025-03-20",
+        "title": "대구광역시 고시 제2025-48호 앵두 재건축 정비구역 변경 지정",
+        "url": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=613048"
+      },
+      {
+        "date": "2022-01-20",
+        "title": "대구광역시 고시 제2022-16호 앵두(남구38) 재건축 정비구역 지정",
+        "url": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=519357"
+      }
+    ],
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": [
+      "2025-12-10"
+    ]
   },
   {
     "id": "namgu-26",
@@ -595,7 +772,8 @@
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-27",
@@ -618,7 +796,8 @@
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-28",
@@ -636,12 +815,44 @@
     "status": "진행 중",
     "completedComplex": null,
     "note": null,
-    "stageDates": {},
-    "notices": [],
+    "stageDates": {
+      "정비구역지정": "2019-03-11",
+      "사업시행인가": "2025-10-23"
+    },
+    "notices": [
+      {
+        "date": "2025-10-23",
+        "title": "대구광역시 남구 고시 제2025-123호 대명6동 44구역 재건축 사업시행계획인가",
+        "url": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=624578"
+      },
+      {
+        "date": "2025-10-20",
+        "title": "대구광역시 고시 제2025-184호 대명6동 44구역 재건축 변경지정",
+        "url": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=624563"
+      },
+      {
+        "date": "2023-07-20",
+        "title": "대구광역시 고시 제2023-147호 대명6동 44구역 재건축 정비계획 변경",
+        "url": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=587374"
+      },
+      {
+        "date": "2022-09-13",
+        "title": "대구광역시 고시 제2022-250호 대명6동 44구역 재건축 정비구역 해제기한 연장",
+        "url": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=561191"
+      },
+      {
+        "date": "2019-03-11",
+        "title": "대구광역시 고시 제2019-43호 대명6동 44구역 재건축 정비구역 지정",
+        "url": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=561233"
+      }
+    ],
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": [
+      "2022-09-13"
+    ]
   },
   {
     "id": "namgu-29",
@@ -664,7 +875,8 @@
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-30",
@@ -687,7 +899,8 @@
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-31",
@@ -710,7 +923,8 @@
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-32",
@@ -733,7 +947,8 @@
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-33",
@@ -756,7 +971,8 @@
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-34",
@@ -779,7 +995,8 @@
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-35",
@@ -802,7 +1019,8 @@
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-36",
@@ -825,7 +1043,8 @@
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-37",
@@ -848,7 +1067,8 @@
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-38",
@@ -871,7 +1091,8 @@
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-39",
@@ -894,7 +1115,8 @@
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-40",
@@ -917,7 +1139,8 @@
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-41",
@@ -935,12 +1158,21 @@
     "status": "진행 중",
     "completedComplex": null,
     "note": null,
-    "stageDates": {},
-    "notices": [],
+    "stageDates": {
+      "정비구역지정": "2021-03-10"
+    },
+    "notices": [
+      {
+        "date": "2021-03-10",
+        "title": "대구광역시 고시 제2021-64호 남봉덕 재건축 정비구역 지정",
+        "url": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=501843"
+      }
+    ],
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   },
   {
     "id": "namgu-42",
@@ -963,6 +1195,7 @@
     "summary": null,
     "risk": null,
     "lat": null,
-    "lng": null
+    "lng": null,
+    "extensions": []
   }
 ]

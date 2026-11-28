@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "대구 재개발 AI 레이더",
+  title: "재생 레이더 — 남구 정비구역 정체 진단",
   description: "대구 남구 재개발·재건축 구역 진행 상황 추적",
 };
 
@@ -11,7 +11,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="ko">
       <body>
         <header className="site-header">
-          <a href="/" className="logo">대구 재개발 AI 레이더</a>
+          <a href="/" className="logo">재생 레이더</a>
           <span className="pill">남구 시범</span>
         </header>
         <main className="container">{children}</main>

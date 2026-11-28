@@ -96,3 +96,22 @@ h2 { font-size: 1rem; margin: 0 0 12px; }
   .stats { grid-template-columns: repeat(2, 1fr); }
   .step-label { font-size: 10px; }
 }
+
+/* ---- 정체 진단 ---- */
+:root { --gray: #4b5563; --gray-bg: #eef0f2; }
+.stat-gray .stat-value { color: var(--gray); }
+.badge-gray { background: var(--gray-bg); color: var(--gray); }
+.score-badge { font-size: 13px; padding: 4px 10px; }
+.zone-card { border-left-width: 4px; }
+.card-red { border-left-color: var(--red); }
+.card-amber { border-left-color: #d97706; }
+.card-blue { border-left-color: var(--blue); }
+.card-green { border-left-color: var(--green); }
+.card-gray { border-left-color: #c4c8cf; }
+.reason { margin-top: 10px; color: var(--text); }
+.meter { height: 10px; background: var(--line); border-radius: 999px; overflow: hidden; margin: 4px 0 12px; }
+.meter-fill { height: 100%; background: var(--blue); }
+.meter-정체 { background: var(--red); }
+.meter-주의 { background: #d97706; }
+.reasons { margin: 0 0 8px; padding-left: 20px; }
+.reasons li { margin: 4px 0; }

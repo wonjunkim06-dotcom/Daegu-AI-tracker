@@ -1,21 +1,24 @@
 import { zones } from "@/lib/zones";
+import { stagnation } from "@/lib/score";
 import ZoneList from "./ZoneList";
 
 export default function Home() {
-  const count = (s: string) => zones.filter((z) => z.status === s).length;
+  const levels = zones.map((z) => stagnation(z).level);
+  const count = (l: string) => levels.filter((x) => x === l).length;
 
   return (
     <>
       <section className="hero">
-        <h1>남구 재개발·재건축 {zones.length}개 구역</h1>
+        <h1>남구 정비구역 정체 진단</h1>
         <p className="muted">
-          공공데이터 두 개를 합쳐도 절반 이상은 현재 상태를 알 수 없습니다. 구역을 눌러 자세히 보세요.
+          대구 남구 재개발·재건축 {zones.length}개 구역을 정체 지수 순으로 보여 줍니다. 정체 지수는 도시정비법 제20조의
+          법정 기한, 정비구역 해제기한 연장 고시, 고시 공백으로 계산합니다.
         </p>
         <div className="stats">
-          <Stat label="진행 중" value={count("진행 중")} tone="blue" />
-          <Stat label="확인 필요" value={count("확인 필요")} tone="amber" />
-          <Stat label="준공 추정" value={count("준공 추정 (단지명 표기)")} tone="green" />
-          <Stat label="구역 해제" value={count("정비구역 해제")} tone="red" />
+          <Stat label="정체 (80점 이상)" value={count("정체")} tone="red" />
+          <Stat label="주의 (50~79점)" value={count("주의")} tone="amber" />
+          <Stat label="정상·후반 단계" value={count("정상") + count("후반 단계")} tone="blue" />
+          <Stat label="상태 미확인" value={count("상태 미확인")} tone="gray" />
         </div>
       </section>
       <ZoneList zones={zones} />

@@ -23,6 +23,7 @@ export type Zone = {
   completedComplex: string | null;
   note: string | null;
   stageDates: Record<string, string>;
+  extensions?: string[]; // 정비구역 해제기한 연장 고시일
   notices: { date: string; title: string; url: string }[];
   summary: string | null;
   risk: { score: number; level: string; factors: string[] } | null;
